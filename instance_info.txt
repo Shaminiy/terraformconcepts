@@ -1,0 +1,1 @@
+Instance is created with external IP demo-instance  
